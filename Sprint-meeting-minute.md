@@ -64,3 +64,25 @@ Contact page
 Date:27/09/2022
 
 
+
+Date/Location: 21/09/22, BUP
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul shupto 
+
+Start Time: 2:30 PM 
+
+End Time: 3.00 PM
+Decisions: Update of given works. Meeting with product owner as per as he requirements, color combinations and others.
+
+Date/Location: 26/09/22 ,Google Meet
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul shupto 
+
+Start Time: 9:00 PM 
+
+End Time: 9.40 PM
+Decisions: Final discussions with all members.
+platform: Meet 
+
+
+
+
+
