@@ -3,7 +3,7 @@ Sprint meeting minute
 
 Date/Location: 18-09-2022, BUP
 
-Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul shupto 
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul Shupto 
 
 Start Time: 2.40 PM 
 
@@ -39,42 +39,49 @@ Tabassum
 Tabassum Ibnat Ena
 Samiul shupto 
 
-1 {Homepage 
-Notice 
-About us } - landing page 
+1 Homepage 
+2.Notice 
+3.About us  
 
-2. Faculty page 
-4. Allumni 
-Date: 27/09/2022
+4. Faculty page 
+5. Allumni 
+Deadline: 27/09/2022
 
-Tasnim Anzum Arnima - 
+Tasnim Anzum - 
 1. Clubs 
 2. Programme 
 3. Necessary files 
 4. Gallery
 5. Staff page
-Date:27/09/2022
+Deadline:27/09/2022
 
-Syeda Sunjida &Tabassum Ibnat Ena  
+Syeda Sunjida & Tabassum Ibnat Ena  
 
-Login page 
-Sign up page 
-Contact page
+1.Login page 
+2.Sign up page 
+3.Contact page
 
-Date:27/09/2022
+Deadline:27/09/2022
 
-
+Meeting Minutes: 120 minutes
 
 Date/Location: 21/09/22, BUP
-Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul shupto 
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul Shupto 
 
 Start Time: 2:30 PM 
 
 End Time: 3.00 PM
-Decisions: Update of given works. Meeting with product owner as per as he requirements, color combinations and others.
-
+Decisions: Update of given works. Meeting with product owner as per as she requirements, color combinations and others.
 Date/Location: 26/09/22 ,Google Meet
-Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul shupto 
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul Shupto 
+
+Start Time: 9:30 PM 
+
+End Time: 10:00 PM
+Decisions: Update of given works.
+platform: Meet 
+Date/Location: 27/09/22 ,Google Meet
+Attendees: Tabassum Ibnat Ena, Syeda Sunjida, Tasnim Anzum , Samiul Shupto 
 
 Start Time: 9:00 PM 
 
